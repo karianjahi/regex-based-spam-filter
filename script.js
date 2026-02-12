@@ -8,7 +8,7 @@ const isSpam = (someText) => {
     return denyList.some(text => text.test(someText));
 };
 
-const dollarRegex = /[0-9] dollars/i;
+const dollarRegex = /[0-9]+\s(hundred|thousand|million|billion)\sdollars/i;
 const denyList = [helpRegex, dollarRegex];
 
 
