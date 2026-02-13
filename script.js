@@ -9,7 +9,7 @@ const isSpam = (someText) => {
 };
 
 const dollarRegex = /[0-9]+\s*(?:hundred|thousand|million|billion)?\s+dollars/i;
-const freeRegex = /(?:\s|^)fr[e3][e3] m[0o]n[e3]y/i;
+const freeRegex = /(?:\s|^)fr[e3][e3] m[0o]n[e3]y(?:\s|$)/i;
 const denyList = [helpRegex, dollarRegex, freeRegex];
 
 
